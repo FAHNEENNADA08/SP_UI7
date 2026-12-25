@@ -1,0 +1,16 @@
+SHADOWZ PRINT - ADMIN LOGIN & GOOGLE AUTHENTICATOR SETUP
+======================================================
+Username: admin
+Password: Shadowz@2026
+Google Authenticator Setup Key (TOTP Secret): LUQXFEHSKAKZVNI4MIO4ET3E37633TPV
+Provisioning URI: otpauth://totp/Shadowz%20Print%20Admin:admin?secret=LUQXFEHSKAKZVNI4MIO4ET3E37633TPV&issuer=Shadowz%20Print%20Admin
+
+Single-Use Recovery Codes (keep safe):
+  - 3B79-9B3C
+  - CF7F-3B52
+  - 2632-F55D
+  - 7A08-9652
+  - E41C-5DD9
+  - D8D3-402C
+  - 4D88-CF1C
+  - 0014-F980
